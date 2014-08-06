@@ -1,1 +1,1 @@
-@2015 [TBOOX](http://www.tboox.org) 
+Copyright 2009-2014 [tboox.org](http://www.tboox.org) All Rights Reserved
