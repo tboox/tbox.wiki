@@ -60,6 +60,7 @@ typedef struct __tb_demo_context_t
 /* //////////////////////////////////////////////////////////////////////////////////////
  * implementation
  */
+// aico对象关闭回调函数
 static tb_bool_t tb_demo_aico_clos(tb_aice_t const* aice)
 {
     // check
@@ -86,6 +87,7 @@ static tb_void_t tb_demo_context_exit(tb_demo_context_t* context)
         tb_free(context);
     }
 }
+// 发送文件事件回调函数
 static tb_bool_t tb_demo_sock_sendf_func(tb_aice_t const* aice)
 {
     // check
@@ -104,7 +106,7 @@ static tb_bool_t tb_demo_sock_sendf_func(tb_aice_t const* aice)
         // save size
         context->size += aice->u.sendf.real;
 
-        // continue to send it?
+        // 如果还没有发送完，则继续发送剩余文件数据
         if (aice->u.sendf.real < aice->u.sendf.size)
         {
             // post sendf from file
@@ -126,6 +128,7 @@ static tb_bool_t tb_demo_sock_sendf_func(tb_aice_t const* aice)
     // ok
     return tb_true;
 }
+// accept事件回调函数
 static tb_bool_t tb_demo_sock_acpt_func(tb_aice_t const* aice)
 {
     // check
@@ -158,11 +161,11 @@ static tb_bool_t tb_demo_sock_acpt_func(tb_aice_t const* aice)
             context->file = tb_file_init(path, TB_FILE_MODE_RO | TB_FILE_MODE_ASIO);
             tb_assert_and_check_break(context->file);
 
-            // init sock aico
+            // 获取客户端连接的aico对象，用于发送数据
             context->aico = aice->u.acpt.aico;
             tb_assert_and_check_break(context->aico);
 
-            // post sendf from file
+            // 投递一个发送文件事件
             if (!tb_aico_sendf(context->aico, context->file, 0ULL, tb_file_size(context->file), tb_demo_sock_sendf_func, context)) break;
 
             // ok
@@ -183,7 +186,7 @@ static tb_bool_t tb_demo_sock_acpt_func(tb_aice_t const* aice)
         // exit loop
         tb_trace_i("acpt[%p]: state: %s", aice->aico, tb_state_cstr(aice->state));
 
-        // clos aico
+        // accept失败，关闭用于监听的aico对象
         if (aice->aico) tb_aico_clos(aice->aico, tb_demo_aico_clos, tb_null);
     }
 
