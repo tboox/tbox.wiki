@@ -797,17 +797,13 @@ static tb_bool_t tb_demo_httpd_acpt(tb_aice_t const* aice)
 
         // trace
         tb_trace_d("acpt[%p]: aico: %p, addr: %u.%u.%u.%u, port: %u", aice->aico, aice->u.acpt.aico, tb_ipv4_u8x4(aice->u.acpt.addr), aice->u.acpt.port);
-#if 1
+
         // init the session
         session = tb_demo_httpd_session_init(httpd, aice->u.acpt.aico);
         tb_assert_and_check_break(session && session->aico);
 
         // recv the header
         if (!tb_aico_recv(session->aico, session->buffer, sizeof(session->buffer), tb_demo_httpd_session_head_recv, session)) break;
-#else
-        tb_used(tb_demo_httpd_session_init);
-        tb_used(tb_demo_httpd_session_head_recv);
-#endif
 
         // ok
         ok = tb_true;
