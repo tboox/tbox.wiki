@@ -3,4 +3,4 @@
 * [代码](https://github.com/waruqi/tbox)
 * [编译](编译)
 * [更新](更新)
-* [下载](http://tboox.net/release/)
+* [下载](下载)
