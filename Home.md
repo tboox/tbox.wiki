@@ -12,11 +12,11 @@ TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac
 支持中间增加多层filter流进行流过滤，实现边读取，内部边进行解压、编码转换、加密等操作，极大的减少了内存使用。 
 
 主要提供以下特性：
-* stream：通用非阻塞流，用于一般的单独io处理。
-* async_stream: 利用asio实现的纯异步流，基于回调模式，可同时处理大量并发io。
-* transfer: 传输器，维护两路流的传输，对async_stream的使用进行更上层的封装，用其可以很方便的实现下载、上传、复制等io传输操作。
-* transfer_pool: 传输池，基于asio，维护大量并发的传输，可以用于实现爬虫、批量下载等等。
-* static_stream: 针对静态数据buffer优化的静态流，用于轻量快速的数据解析。
+1. stream：通用非阻塞流，用于一般的单独io处理。
+2. async_stream: 利用asio实现的纯异步流，基于回调模式，可同时处理大量并发io。
+3. transfer: 传输器，维护两路流的传输，对async_stream的使用进行更上层的封装，用其可以很方便的实现下载、上传、复制等io传输操作。
+4. transfer_pool: 传输池，基于asio，维护大量并发的传输，可以用于实现爬虫、批量下载等等。
+5. static_stream: 针对静态数据buffer优化的静态流，用于轻量快速的数据解析。
 
 ## asio库
 1. 支持reactor和proactor两种模型，针对不同平台，采用epoll/poll/select/kqueue/iocp接口，最大化异步操作的性能。
@@ -49,7 +49,7 @@ TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac
 4. 以迭代器为接口，实现算法和容器的分离，类似stl，但是c实现的，更加轻量。
 
 ## 网络库
-实现http、cookies、dns解析与缓存、ipv4、url的封装。
+1. 实现http、cookies、dns解析与缓存、ipv4、url的封装。
 
 ## 数学运算库
 1. 提供各种精度的定点运算支持
@@ -80,10 +80,10 @@ TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac
 7. 提供跨平台动态库加载接口（如果系统支持的话）
 
 ## 压缩库
-支持zlib/zlibraw/gzip的压缩与解压（需要第三方zlib库支持）。
+1. 支持zlib/zlibraw/gzip的压缩与解压（需要第三方zlib库支持）。
 
 ## 字符编码库
-支持utf8、utf16、gbk、gb2312、uc2、uc4 之间的互相转码，并且支持大小端格式。
+1. 支持utf8、utf16、gbk、gb2312、uc2、uc4 之间的互相转码，并且支持大小端格式。
 
 ## 实用工具库
-提供base64/32编解码、crc32、md5、sha等hash算法、日志输出、断言、url编解码
+1. 提供base64/32编解码、crc32、md5、sha等hash算法、日志输出、断言、url编解码
