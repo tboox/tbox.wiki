@@ -164,6 +164,7 @@ tb_size_t count = 10000000;
  * 来进行
  */
 tb_bloom_filter_ref_t filter = tb_bloom_filter_init(TB_BLOOM_FILTER_PROBABILITY_0_01, 3, count, tb_item_func_long());
+
 if (filter)
 {
     tb_size_t i = 0;
