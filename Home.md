@@ -14,10 +14,10 @@ TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac
 主要提供以下特性：
 
 1. stream：通用非阻塞流，用于一般的单独io处理。
-2. async_stream: 利用asio实现的纯异步流，基于回调模式，可同时处理大量并发io。
-3. transfer: 传输器，维护两路流的传输，对async_stream的使用进行更上层的封装，用其可以很方便的实现下载、上传、复制等io传输操作。
-4. transfer_pool: 传输池，基于asio，维护大量并发的传输，可以用于实现爬虫、批量下载等等。
-5. static_stream: 针对静态数据buffer优化的静态流，用于轻量快速的数据解析。
+2. async_stream：利用asio实现的纯异步流，基于回调模式，可同时处理大量并发io。
+3. transfer：传输器，维护两路流的传输，对async_stream的使用进行更上层的封装，用其可以很方便的实现下载、上传、复制等io传输操作。
+4. transfer_pool：传输池，基于asio，维护大量并发的传输，可以用于实现爬虫、批量下载等等。
+5. static_stream：针对静态数据buffer优化的静态流，用于轻量快速的数据解析。
 
 ## asio库
 1. 支持reactor和proactor两种模型，针对不同平台，采用epoll/poll/select/kqueue/iocp接口，最大化异步操作的性能。
