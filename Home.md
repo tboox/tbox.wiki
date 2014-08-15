@@ -79,7 +79,7 @@ TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac
 7. 提供跨平台动态库加载接口（如果系统支持的话）
 
 ## 压缩库
-支持zlib/zlibraw/gzip的压缩与解压（需要第三放zlib库支持）。
+支持zlib/zlibraw/gzip的压缩与解压（需要第三方zlib库支持）。
 
 ## 字符编码库
 支持utf8、utf16、gbk、gb2312、uc2、uc4 之间的互相转码，并且支持大小端格式。
