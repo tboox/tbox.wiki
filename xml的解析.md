@@ -17,7 +17,7 @@ if (istream)
     if (tb_stream_open(istream))
     {
         // 初始化读取器
-        tb_handle_t reader = tb_xml_reader_init(istream);
+        tb_xml_reader_ref_t reader = tb_xml_reader_init(istream);
         if (reader)
         {
             // 加载数据, root 为根节点
@@ -54,7 +54,7 @@ if (istream)
     if (tb_stream_open(istream))
     {
         // 初始化读取器
-        tb_handle_t reader = tb_xml_reader_init(istream);
+        tb_xml_reader_ref_t reader = tb_xml_reader_init(istream);
         if (reader)
         {
             // 初始化xml读取器事件
@@ -185,7 +185,7 @@ if (istream)
     if (tb_stream_open(istream))
     {
         // 初始化读取器
-        tb_handle_t reader = tb_xml_reader_init(istream);
+        tb_xml_reader_ref_t reader = tb_xml_reader_init(istream);
         if (reader)
         {
             // 将reader跳转到指定路径
