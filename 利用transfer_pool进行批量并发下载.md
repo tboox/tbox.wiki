@@ -6,6 +6,8 @@ TBOX提供上层高度封装的传输池来进行客户端的并发批量下载�
 
 如果需要高并发的情况，则可以通过tb_transfer_pool_init、tb_aicp_init手动创建：transfer_pool和aicp，指定aicp需要的并发量，来提高并发需求。
 
+如果要对每个io传输更加灵活的控制，可以直接使用async_transfer，自己上层做管理就行了。
+
 ```c
 // 传输信息回调函数
 static tb_bool_t tb_demo_transfer_done_func(tb_size_t state, tb_hize_t offset, tb_hong_t size, tb_hize_t save, tb_size_t rate, tb_cpointer_t priv)
