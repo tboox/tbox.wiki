@@ -32,7 +32,7 @@ tb_transfer_pool_done(tb_transfer_pool(), "https://www.xxxx.com/file4", "/tmp/d"
 
 // 投递几个文件copy任务
 tb_transfer_pool_done(tb_transfer_pool(), "/tmp/file1", "/tmp/e", 0, 0, tb_demo_transfer_done_func, tb_null, tb_null));
-tb_transfer_pool_done(tb_transfer_pool(), "c://xxxx/file2", "/tmp/f", 0, 0, tb_demo_transfer_done_func, tb_null, tb_null));
+tb_transfer_pool_done(tb_transfer_pool(), "/tmp/file2", "/tmp/f", 0, 0, tb_demo_transfer_done_func, tb_null, tb_null));
 
 // 投递几个文件copy任务
 tb_transfer_pool_done(tb_transfer_pool(), "/tmp/file1", "/tmp/g", 0, 0, tb_demo_transfer_done_func, tb_null, tb_null));
