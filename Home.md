@@ -90,4 +90,4 @@ TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac
 1. 提供base64/32编解码、crc32、md5、sha等hash算法、日志输出、断言、url编解码
 
 ## 支付宝捐助
-![捐助](http://tboox.net/ruki/donate.png)
+![捐助](http://tboox.net/ruki/donate.png=128x128)
