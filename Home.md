@@ -94,20 +94,3 @@ TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac
 <img src="http://www.tboox.net/ruki/alipay.png" alt="alipay" width="128" height="128">
 
 #### paypal
-<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-<input type="hidden" name="cmd" value="_s-xclick">
-<input type="hidden" name="hosted_button_id" value="HEMJWVEAY3N5W">
-<table>
-<tr><td><input type="hidden" name="on0" value="support us">support us</td></tr><tr><td><select name="os0">
-	<option value="option">option $ 1.00 USD</option>
-	<option value="option">option $ 10.00 USD</option>
-	<option value="option">option $ 30.00 USD</option>
-	<option value="option">option $ 50.00 USD</option>
-	<option value="option">option $ 100.00 USD</option>
-	<option value="option">option $ 500.00 USD</option>
-</select> </td></tr>
-</table>
-<input type="hidden" name="currency_code" value="USD">
-<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif" border="0" name="submit" alt="PayPal——最安全便捷的在线支付方式！">
-<img alt="" border="0" src="https://www.paypalobjects.com/zh_XC/i/scr/pixel.gif" width="1" height="1">
-</form>
