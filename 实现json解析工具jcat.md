@@ -173,7 +173,8 @@ tb_int_t main(tb_int_t argc, tb_char_t** argv)
                     if (tb_option_find(option, "filter")) 
                         object = tb_object_seek(root, tb_option_item_cstr(option, "filter"), tb_true);
 
-                    // dump 数据对象，这里主要为了过滤 字符串内容的 ""， 否则直接使用tb_object_dump会更简单，只需一行代码
+                    // dump 数据对象，这里主要为了过滤 字符串内容的 ""
+                    // 否则直接使用tb_object_dump会更简单，只需一行代码
                     if (object) 
                     {
                         // done
