@@ -150,21 +150,20 @@ tb_size_t count = 10000000;
  *
  * count：指定的元素规模数
  *
- * tb_item_func_long()：容器的元素类型，主要是用其内定的hash函数，如果要自定义hash函数，可以替换:
+ * tb_element_long()：容器的元素类型，主要是用其内定的hash函数，如果要自定义hash函数，可以替换:
  *
- * tb_size_t tb_xxxxxx_hash(tb_item_func_t* func, tb_cpointer_t data, tb_size_t mask, tb_size_t index)
+ * tb_size_t tb_xxxxxx_hash(tb_element_ref_t element, tb_cpointer_t data, tb_size_t mask, tb_size_t index)
  * {
  *      // mask为hash掩码，index为第index个hash算法的索引
  *      return compute_hash(data, index) & mask;
  * }
  *
- * tb_item_func_t func = tb_item_func_long();
- * func.hash = tb_xxxxxx_hash;
+ * tb_element_t element = tb_element_long();
+ * element.hash = tb_xxxxxx_hash;
  *
  * 来进行
  */
-tb_bloom_filter_ref_t filter = tb_bloom_filter_init(TB_BLOOM_FILTER_PROBABILITY_0_01, 3, count, tb_item_func_long());
-
+tb_bloom_filter_ref_t filter = tb_bloom_filter_init(TB_BLOOM_FILTER_PROBABILITY_0_01, 3, count, tb_element_long());
 if (filter)
 {
     tb_size_t i = 0;
@@ -215,3 +214,4 @@ typedef enum __tb_bloom_filter_probability_e
 }tb_bloom_filter_probability_e;
 
 ```
+
