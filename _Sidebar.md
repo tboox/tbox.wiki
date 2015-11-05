@@ -3,6 +3,7 @@
 * [主页](http://www.tboox.org)
 * [代码](https://github.com/waruqi/tbox)
 * [编译](编译)
+* [使用](使用)
 * [更新](更新)
 * [下载](下载)
 * [联系](联系)
