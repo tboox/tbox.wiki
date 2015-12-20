@@ -16,7 +16,7 @@ tb_hash_map_ref_t hash_map = tb_hash_map_init(8, tb_element_str(tb_true), tb_ele
 if (hash_map)
 {
     // 设置键值对："key" => 123
-    tb_hash_map_set(hash_map, "key", (tb_pointer_t)123);
+    tb_hash_map_insert(hash_map, "key", (tb_pointer_t)123);
 
     // 获取值
     tb_long_t value = (tb_long_t)tb_hash_map_get(hash_map, "key");
@@ -36,7 +36,7 @@ if (hash_map)
     tb_struct_xxxx_t xxxx = {0};
 
     // 设置键值对：xxxx => tb_true
-    tb_hash_map_set(hash_map, &xxxx, (tb_pointer_t)tb_true);
+    tb_hash_map_insert(hash_map, &xxxx, (tb_pointer_t)tb_true);
 
     // 判断键是否存在
     if (tb_hash_map_get(hash_map, &xxxx)) 
@@ -56,7 +56,7 @@ tb_hash_map_ref_t hash_map = tb_hash_map_init(0, tb_element_str(tb_false), tb_el
 if (hash_map)
 {
     // 设置键值对："key" => 123
-    tb_hash_map_set(hash_map, "key", (tb_pointer_t)123);
+    tb_hash_map_insert(hash_map, "key", (tb_pointer_t)123);
 
     // 获取u位整型键值
     tb_uint8_t value = (tb_uint8_t)tb_hash_map_get(hash_map, "key");
