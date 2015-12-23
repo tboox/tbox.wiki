@@ -116,7 +116,7 @@ tb_remove_first(vector, "xxx");
 tb_remove_if(vector, tb_predicate_le, (tb_cpointer_t)10);
 
 // 统计所有 > 10的元素个数
-tb_remove_if(vector, tb_predicate_be, (tb_cpointer_t)10);
+tb_count_all_if(vector, tb_predicate_be, (tb_cpointer_t)10);
 ```
 
 其他算法，可以参考：[排序和查找算法的使用](排序和查找算法的使用)
