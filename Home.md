@@ -97,6 +97,11 @@ TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac
 8. 实现单例模块，可以对静态对象、实例对象进行快速的单例封装，实现全局线程安全
 9. 实现option模块，对命令行参数进行解析，提供快速方便的命令行选项建立和解析操作，对于写终端程序还是很有帮助的  
 
+## 正则表达式库
+1. 支持匹配和替换操作
+2. 支持全局、多行、大小写不敏感等模式
+3. 使用pcre, pcre2和posix正则库
+
 ## 捐助
 #### alipay
 <img src="http://www.tboox.net/ruki/alipay.png" alt="alipay" width="128" height="128">
