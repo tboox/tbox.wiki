@@ -1,3 +1,4 @@
+###中文
 * [文档](目录)
 * [手册](http://tboox.github.io/doc/tbox/html/index.html)
 * [主页](http://www.tboox.org)
@@ -9,3 +10,12 @@
 * [联系](联系)
 * [捐助](donate)
 * [公告](公告)
+
+### English
+* [documents](documents)
+* [website](http://www.tboox.org)
+* [codes](https://github.com/waruqi/tbox)
+* [install](install)
+* [changelogs](changelogs)
+* [contacts](contacts)
+* [donate](donate)
