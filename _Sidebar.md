@@ -15,7 +15,7 @@
 * [documents](documents)
 * [website](http://www.tboox.org)
 * [codes](https://github.com/waruqi/tbox)
-* [install](install)
+* [build](build)
 * [changelogs](changelogs)
 * [contacts](contacts)
 * [donate](donate)
