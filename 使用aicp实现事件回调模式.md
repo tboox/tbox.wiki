@@ -1,4 +1,4 @@
-相对于asio事件等待池aiop的reactor模式，基于proactor模式的事件回调池aicp封转的更加的上层。
+相对于asio事件等待池aiop的reactor模式，基于proactor模式的事件回调池aicp封装的更加的上层。
 
 1. 在类unix系统上
 
