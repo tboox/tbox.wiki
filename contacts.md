@@ -1,4 +1,4 @@
-* email：waruqi@gmail.com
-* website：http://www.tboox.org
-* twitter：https://twitter.com/waruqi
-* QQ group：343118190
+* email: waruqi@gmail.com
+* website: http://www.tboox.org
+* twitter: https://twitter.com/waruqi
+* QQ group: 343118190
