@@ -100,12 +100,3 @@ TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac
 1. 支持匹配和替换操作
 2. 支持全局、多行、大小写不敏感等模式
 3. 使用pcre, pcre2和posix正则库
-
-## 捐助
-#### alipay
-<img src="http://www.tboox.net/ruki/alipay.png" alt="alipay" width="128" height="128">
-
-#### paypal
-<a href="http://tboox.net/%E6%8D%90%E5%8A%A9/">
-<img src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif" alt="palpay">
-</a>
