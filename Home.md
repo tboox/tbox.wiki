@@ -1,3 +1,196 @@
+# The Treasure Box Library [![Build Status](https://api.travis-ci.org/waruqi/tbox.svg)](https://travis-ci.org/waruqi/tbox) [![Coverage Status](https://coveralls.io/repos/waruqi/tbox/badge.svg?branch=master&service=github)](https://coveralls.io/github/waruqi/tbox?branch=master) [![donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://github.com/waruqi/tbox/wiki/donate)
+
+## introduction
+
+TBOX is a mutli-platform c library for unix, windows, mac, ios, android, etc.
+
+It is similar to glibc, but simpler and more convenient.
+It includes asio, stream, network, container, algorithm, object, memory, database, string, charset, math, regex, libc, libm, utils and other library modules.
+
+* [Documents](https://github.com/waruqi/tbox/wiki/documents)
+* [Github](https://github.com/waruqi/tbox)
+
+## features
+
+#### the stream library
+- supports file, data, http and socket source
+- supports the stream filter for gzip, charset and...
+- implements transfer for two stream
+- implements transfer pool (asio) for multi-stream
+- implements the static buffer stream for parsing data
+
+#### the asynchronous io library
+- supports reactor and proactor mode
+- using epoll, poll, select, kqueue and iocp os system api
+
+#### the database library
+- supports mysql and sqlite3 database and enumerates data using the iterator mode
+
+#### the xml parser library
+- supports DOM and SAX mode and supports xpath
+
+#### the serialization and deserialization library. 
+- supports xml, json, bplist, xplist, binary formats
+
+#### the memory library
+- implements some memory pools for optimizing memory
+- supports fast memory error detecting. it can detect the following types of bugs for the debug mode:
+  - out-of-bounds accesses to heap and globals
+  - use-after-free
+  - double-free, invalid free
+  - memory leaks
+
+#### the container library
+- implements hash table, single list, double list, vector, stack, queue
+  and min/max heap. supports iterator mode for algorithm
+
+#### the algorithm library
+- using the iterator mode
+- implements find, binary find and reverse find algorithm
+- implements sort, bubble sort, quick sort, heap sort and insert sort algorithm
+- implements count, walk items, reverse walk items, for_all and rfor_all
+
+#### the network library
+- implements dns(cached), ssl(openssl and polarssl), http and cookies
+- supports asynchronous io mode for dns, ssl and http using the asio and stream library
+
+#### the platform library
+- implements timer, fast and low precision timer
+- implements atomic and atomic64 operation
+- implements spinlock, mutex, event, semaphore, thread and thread pool 
+- implements file, socket operation
+
+#### the charset library
+- supports utf8, utf16, gbk, gb2312, uc2 and uc4
+- supports big endian and little endian mode
+
+#### the zip library
+- supports gzip, zlibraw, zlib formats using the zlib library if exists
+- implements lzsw, lz77 and rlc algorithm
+
+#### the utils library
+- implements base32, base64 encoder and decoder
+- implements crc32, adler32, md5 and sha1 hash algorithm
+- implements assert and trace output for the debug mode
+- implements bits operation for parsing u8, u16, u32, u64 data
+
+#### the math library
+- implements random generator
+- implements fast fixed-point calculation, supports 6-bits, 16-bits, 30-bits fixed-point number
+
+#### the libc library
+- implements lightweight libc library interfaces, the interface name contains tb_xxx prefix for avoiding conflict
+- implements strixxx strrxxx wcsixxx wcsrxxx interface extension
+- optimizes some frequently-used interface, .e.g. memset, memcpy, strcpy ... 
+- implements memset_u16, memset_u32, memset_u64 extension interfaces
+
+#### the libm library
+- implements lightweight libm library interfaces, the interface name contains tb_xxx prefix for avoiding conflict
+- supports float and double type
+
+#### the regex library
+- supports match and replace
+- supports global/multiline/caseless mode
+- uses pcre, pcre2 and posix regex modules
+
+## projects
+
+some projects using tbox:
+
+* [gbox](https://github.com/waruqi/gbox)
+* [itrace](https://github.com/waruqi/itrace)
+* [more](https://github.com/waruqi/tbox/wiki/tbox-projects)
+
+## build
+
+please install xmake first: [xmake](https://github.com/waruqi/xmake)
+
+
+```bash
+	// build for the host platform
+    cd ./tbox
+    xmake
+
+	// build for the iphoneos platform
+    cd ./tbox
+    xmake f -p iphoneos 
+    xmake
+    
+	// build for the android platform
+    cd ./tbox
+    xmake f -p android --ndk=xxxxx
+    xmake
+```
+
+## example
+
+```c
+    #include "tbox/tbox.h"
+
+    int main(int argc, char** argv)
+    {
+        // init tbox
+        if (!tb_init(tb_null, tb_null)) return 0;
+
+        // trace
+        tb_trace_i("hello tbox");
+
+        // init vector
+        tb_vector_ref_t vector = tb_vector_init(0, tb_element_cstr(tb_true));
+        if (vector)
+        {
+            // insert item
+            tb_vector_insert_tail(vector, "hello");
+            tb_vector_insert_tail(vector, "tbox");
+
+            // dump all items
+            tb_for_all (tb_char_t const*, cstr, vector)
+            {
+                // trace
+                tb_trace_i("%s", cstr);
+            }
+
+            // exit vector
+            tb_vector_exit(vector);
+        }
+
+        // init stream
+        tb_stream_ref_t stream = tb_stream_init_from_url("http://www.xxx.com/file.txt");
+        if (stream)
+        {
+            // open stream
+            if (tb_stream_open(stream))
+            {
+                // read line
+                tb_long_t size = 0;
+                tb_char_t line[TB_STREAM_BLOCK_MAXN];
+                while ((size = tb_stream_bread_line(stream, line, sizeof(line))) >= 0)
+                {
+                    // trace
+                    tb_trace_i("line: %s", line);
+                }
+            }
+
+            // exit stream
+            tb_stream_exit(stream);
+        }
+
+        // wait some time
+        getchar();
+
+        // exit tbox
+        tb_exit();
+        return 0;
+    }
+```
+#### contacts
+
+- email:   	    
+	- waruqi@gmail.com
+- website: 	    
+	- http://www.tboox.org
+	- http://www.tboox.net
+
 ## 简介
 TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac、ios、android以及其他嵌入式系统。
 
@@ -94,9 +287,107 @@ TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac
 6. 实现swap16、swap32、swap64等位交换操作，并针对各个平台进行了优化。
 7. 实现一些高级的位处理接口，例如：位0的快速统计、前导0和前导1的快速位计数、后导01的快速位计数
 8. 实现单例模块，可以对静态对象、实例对象进行快速的单例封装，实现全局线程安全
-9. 实现option模块，对命令行参数进行解析，提供快速方便的命令行选项建立和解析操作，对于写终端程序还是很有帮助的  
+9. 实现option模块，对命令行参数进行解析，提供快速方便的命令行选项建立和解析操作，对于写终端程序还是很有帮助的   
 
 ## 正则表达式库
 1. 支持匹配和替换操作
 2. 支持全局、多行、大小写不敏感等模式
 3. 使用pcre, pcre2和posix正则库
+
+## 一些使用tbox的项目：
+
+* [gbox](https://github.com/waruqi/gbox)
+* [itrace](https://github.com/waruqi/itrace)
+* [更多项目](https://github.com/waruqi/tbox/wiki/%E4%BD%BF%E7%94%A8tbox%E7%9A%84%E5%BC%80%E6%BA%90%E5%BA%93)
+
+## 编译 
+
+请先安装: [xmake](https://github.com/waruqi/xmake)
+
+```bash
+	// 默认直接编译当前主机平台
+    cd ./tbox
+    xmake
+
+	// 编译iphoneos平台
+    cd ./tbox
+    xmake f -p iphoneos 
+    xmake
+    
+	// 编译android平台
+    cd ./tbox
+    xmake f -p android --ndk=xxxxx
+    xmake
+```
+
+## 例子
+
+```c
+    #include "tbox/tbox.h"
+
+    int main(int argc, char** argv)
+    {
+        // init tbox
+        if (!tb_init(tb_null, tb_null)) return 0;
+
+        // trace
+        tb_trace_i("hello tbox");
+
+        // init vector
+        tb_vector_ref_t vector = tb_vector_init(0, tb_element_cstr(tb_true));
+        if (vector)
+        {
+            // insert item
+            tb_vector_insert_tail(vector, "hello");
+            tb_vector_insert_tail(vector, "tbox");
+
+            // dump all items
+            tb_for_all (tb_char_t const*, cstr, vector)
+            {
+                // trace
+                tb_trace_i("%s", cstr);
+            }
+
+            // exit vector
+            tb_vector_exit(vector);
+        }
+
+        // init stream
+        tb_stream_ref_t stream = tb_stream_init_from_url("http://www.xxx.com/file.txt");
+        if (stream)
+        {
+            // open stream
+            if (tb_stream_open(stream))
+            {
+                // read line
+                tb_long_t size = 0;
+                tb_char_t line[TB_STREAM_BLOCK_MAXN];
+                while ((size = tb_stream_bread_line(stream, line, sizeof(line))) >= 0)
+                {
+                    // trace
+                    tb_trace_i("line: %s", line);
+                }
+            }
+
+            // exit stream
+            tb_stream_exit(stream);
+        }
+
+        // wait some time
+        getchar();
+
+        // exit tbox
+        tb_exit();
+        return 0;
+    }
+```
+#### 联系方式
+
+- email:   	    
+	- waruqi@gmail.com
+	- waruqi@126.com
+- website: 	    
+	- http://www.tboox.org
+	- http://www.tboox.net
+- qq(group):    
+	- 343118190
