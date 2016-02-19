@@ -1,4 +1,4 @@
-# The Treasure Box Library
+# The Treasure Box Library [![donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://github.com/waruqi/tbox/wiki/donate)
 
 ## introduction
 
@@ -105,19 +105,20 @@ some projects using tbox:
 
 please install xmake first: [xmake](https://github.com/waruqi/xmake)
 
-	// build for the host platform
+    // build for the host platform
     cd ./tbox
     xmake
 
-	// build for the iphoneos platform
+    // build for the iphoneos platform
     cd ./tbox
     xmake f -p iphoneos 
     xmake
     
-	// build for the android platform
+    // build for the android platform
     cd ./tbox
     xmake f -p android --ndk=xxxxx
     xmake
+```
 
 ## example
 
@@ -181,11 +182,11 @@ please install xmake first: [xmake](https://github.com/waruqi/xmake)
 
 #### contacts
 
-- email:   	    
-	- waruqi@gmail.com
-- website: 	    
-	- http://www.tboox.org
-	- http://www.tboox.net
+- email:        
+    - waruqi@gmail.com
+- website:      
+    - http://www.tboox.org
+    - http://www.tboox.net
 
 ## 简介
 TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac、ios、android以及其他嵌入式系统。
@@ -300,25 +301,22 @@ TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac
 
 请先安装: [xmake](https://github.com/waruqi/xmake)
 
-```bash
-	// 默认直接编译当前主机平台
+    // 默认直接编译当前主机平台
     cd ./tbox
     xmake
 
-	// 编译iphoneos平台
+    // 编译iphoneos平台
     cd ./tbox
     xmake f -p iphoneos 
     xmake
     
-	// 编译android平台
+    // 编译android平台
     cd ./tbox
     xmake f -p android --ndk=xxxxx
     xmake
-```
 
 ## 例子
 
-```c
     #include "tbox/tbox.h"
 
     int main(int argc, char** argv)
@@ -376,14 +374,14 @@ TBOX是一个用c语言实现的多平台开发库，支持windows、linux、mac
         tb_exit();
         return 0;
     }
-```
+
 #### 联系方式
 
-- email:   	    
-	- waruqi@gmail.com
-	- waruqi@126.com
-- website: 	    
-	- http://www.tboox.org
-	- http://www.tboox.net
+- email:        
+    - waruqi@gmail.com
+    - waruqi@126.com
+- website:      
+    - http://www.tboox.org
+    - http://www.tboox.net
 - qq(group):    
-	- 343118190
+    - 343118190
