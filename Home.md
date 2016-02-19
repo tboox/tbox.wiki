@@ -118,7 +118,6 @@ please install xmake first: [xmake](https://github.com/waruqi/xmake)
     cd ./tbox
     xmake f -p android --ndk=xxxxx
     xmake
-```
 
 ## example
 
