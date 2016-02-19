@@ -7,7 +7,7 @@ Thanks!
 
 ####paypal
 
-<a href="http://tboox.org/donation.html">
+<a href="http://tboox.org/donation/">
 <img src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif" alt="paypal">
 </a>
 
