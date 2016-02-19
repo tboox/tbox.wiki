@@ -105,8 +105,6 @@ some projects using tbox:
 
 please install xmake first: [xmake](https://github.com/waruqi/xmake)
 
-
-```bash
 	// build for the host platform
     cd ./tbox
     xmake
@@ -182,7 +180,7 @@ please install xmake first: [xmake](https://github.com/waruqi/xmake)
         tb_exit();
         return 0;
     }
-```
+
 #### contacts
 
 - email:   	    
