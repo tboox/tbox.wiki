@@ -8,16 +8,20 @@ Thanks!
 ####paypal
 
 <a href="http://tboox.org/donation/">
-<img src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif" alt="paypal">
+<img src="http://tboox.org/static/img/donate.gif" alt="paypal">
 </a>
 
 #### alipay 
 
-<img src="http://www.tboox.net/ruki/alipay.png" alt="alipay" width="256" height="256">
+<img src="http://tboox.org/static/img/alipay.png" alt="alipay" width="256" height="256">
 
 #### 支付宝账号
 
 waruqi@gmail.com
+
+#### weixin 
+
+<img src="http://tboox.org/static/img/weixin.png" alt="alipay" width="256" height="256">
 
 #### 捐助者列表（Supporters）
 
