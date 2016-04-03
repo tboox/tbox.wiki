@@ -1,1 +1,1 @@
-[Chinese document](文档)
+[Chinese document](目录)
