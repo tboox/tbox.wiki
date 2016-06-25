@@ -12,10 +12,10 @@
 * [公告](公告)
 
 ### English
-* [documents](documents)
-* [website](http://www.tboox.org)
-* [codes](https://github.com/waruqi/tbox)
-* [build](build)
-* [changelogs](changelogs)
-* [contacts](contacts)
-* [donate](donate)
+* [Documents](documents)
+* [Website](http://www.tboox.org)
+* [Codes](https://github.com/waruqi/tbox)
+* [Build](build)
+* [Changelog](changelogs)
+* [Contacts](contacts)
+* [Donate](donate)
