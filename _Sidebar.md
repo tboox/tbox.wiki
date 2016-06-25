@@ -9,7 +9,6 @@
 * [下载](下载)
 * [联系](联系)
 * [捐助](donate)
-* [公告](公告)
 
 ### English
 * [Documents](documents)
