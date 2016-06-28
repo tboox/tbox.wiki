@@ -8,7 +8,7 @@
 * [更新](https://github.com/waruqi/tbox/blob/master/CHANGELOG.md)
 * [下载](下载)
 * [联系](联系)
-* [捐助](donate)
+* [捐助](http://tboox.org/cn/donation/)
 
 ### English
 * [Documents](documents)
@@ -17,4 +17,4 @@
 * [Build](build)
 * [Changelog](https://github.com/waruqi/tbox/blob/master/CHANGELOG.md)
 * [Contacts](contacts)
-* [Donate](donate)
+* [Donate](http://tboox.org/donation/)
