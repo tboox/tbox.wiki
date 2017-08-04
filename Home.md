@@ -1,6 +1,5 @@
 <div align="center">
   <h1>tbox</h1>
-
   <div>
     <a href="https://travis-ci.org/tboox/tbox">
       <img src="https://img.shields.io/travis/tboox/tbox/master.svg?style=flat-square" alt="travis-ci" />
