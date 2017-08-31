@@ -1,4 +1,4 @@
-###中文
+### 中文
 * [文档](目录)
 * [手册](http://tboox.github.io/doc/tbox/html/index.html)
 * [主页](http://www.tboox.org)
