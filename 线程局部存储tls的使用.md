@@ -112,7 +112,7 @@ static tb_int_t tb_thread_local_test(tb_cpointer_t priv)
 
 #### tbox提供的`thread_local`接口封装
 
-最近对tbox的tls接口进行了改造，并且重构了实现逻辑，在剪口易用性、功能性以及效率上都得到了很大的提升。。
+最近对tbox的tls接口进行了改造，并且重构了实现逻辑，在接口易用性、功能性以及效率上都得到了很大的提升。。
 
 目前支持以下功能：
 
@@ -120,7 +120,7 @@ static tb_int_t tb_thread_local_test(tb_cpointer_t priv)
 * 支持在线程内部进行线程安全的key创建
 * tbox退出时会自动销毁所有创建的key，当然也可以提前主动销毁它
 
-用起来也很方便，很pthread很类似，但是内部自动调用了`pthread_once`，不用想pthread那样显式的去调用它了，例如：
+用起来也很方便，很pthread很类似，但是内部自动调用了`pthread_once`，不用像pthread那样显式的去调用它了，例如：
 
 ```c
 static tb_void_t tb_demo_thread_local_free(tb_cpointer_t priv)
