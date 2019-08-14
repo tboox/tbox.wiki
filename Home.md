@@ -1,5 +1,8 @@
 <div align="center">
-  <h1>tbox</h1>
+
+  <a href="https://tboox.io">
+    <img width="200" heigth="200" src="https://tboox.io/assets/img/logo_text.png">
+  </a>  
 
   <div>
     <a href="https://travis-ci.org/tboox/tbox">
@@ -7,9 +10,6 @@
     </a>
     <a href="https://ci.appveyor.com/project/waruqi/tbox/branch/master">
       <img src="https://img.shields.io/appveyor/ci/waruqi/tbox/master.svg?style=flat-square" alt="appveyor-ci" />
-    </a>
-    <a href="https://codecov.io/gh/tboox/tbox">
-      <img src="https://img.shields.io/codecov/c/github/tboox/tbox/master.svg?style=flat-square" alt="Coverage" />
     </a>
     <a href="https://github.com/tboox/tbox/releases">
       <img src="https://img.shields.io/github/release/tboox/tbox.svg?style=flat-square" alt="Github All Releases" />
@@ -31,7 +31,7 @@
     <a href="https://jq.qq.com/?_wv=1027&k=5hpwWFv">
       <img src="https://img.shields.io/badge/chat-on%20QQ-ff69b4.svg?style=flat-square" alt="QQ" />
     </a>
-    <a href="http://tboox.org/donation/">
+    <a href="https://tboox.org/donation/">
       <img src="https://img.shields.io/badge/donate-us-orange.svg?style=flat-square" alt="Donate" />
     </a>
   </div>
@@ -54,7 +54,7 @@ It supports the following platforms:
 - Android
 - iOS
 
-And it provides many compiling options using [xmake](http://www.xmake.io):
+And it provides many compiling options using [xmake](https://github.com/xmake-io/xmake):
 
 * Release: Disable debug information, assertion, memory checking and enable optimization.
 * Debug: Enable debug information, assertion, memory checking and disable optimization.
@@ -63,8 +63,8 @@ And it provides many compiling options using [xmake](http://www.xmake.io):
 
 If you want to know more, please refer to:
 
-* [HomePage](http://tboox.org)
-* [Documents](https://github.com/tboox/tbox/wiki/documents)
+* [HomePage](https://tboox.org)
+* [Documents](https://tboox.io/#/getting_started)
 * [Github](https://github.com/tboox/tbox)
 * [Gitee](https://gitee.com/tboox/tbox)
 
@@ -80,7 +80,7 @@ If you want to know more, please refer to:
 
 #### The coroutine library 
 
-- Provides high-performance coroutine switch(refer to [reports](http://tboox.org/2016/10/28/benchbox-coroutine/))
+- Provides high-performance coroutine switch(refer to [reports](https://tboox.org/2016/10/28/benchbox-coroutine/))
 - Supports arm, arm64, x86, x86_64 ..
 - Provides channel interfaces
 - Provides semaphore and lock interfaces
@@ -197,7 +197,7 @@ Some projects using tbox:
 
 ## Build
 
-Please install xmake first: [xmake](https://github.com/tboox/xmake)
+Please install xmake first: [xmake](https://github.com/xmake-io/xmake)
 
 ```console
 # build for the host platform
@@ -290,5 +290,6 @@ int main(int argc, char** argv)
 ## Contacts
 
 * Email：[waruqi@gmail.com](mailto:waruqi@gmail.com)
-* Homepage：[tboox.org](http://www.tboox.org)
+* Homepage：[tboox.org](https://tboox.org)
 * Community：[/r/tboox on reddit](https://www.reddit.com/r/tboox/)
+
