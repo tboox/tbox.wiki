@@ -1,24 +1,21 @@
 <div align="center">
 
   <a href="https://tboox.io">
-    <img width="200" heigth="200" src="https://tboox.io/assets/img/logo_text.png">
+    <img width="160" heigth="160" src="https://tboox.io/assets/img/logo_text.png">
   </a>  
 
   <div>
-    <a href="https://travis-ci.org/tboox/tbox">
-      <img src="https://img.shields.io/travis/tboox/tbox/master.svg?style=flat-square" alt="travis-ci" />
+    <a href="https://github.com/tboox/tbox/actions?query=workflow%3Abuild">
+      <img src="https://img.shields.io/github/workflow/status/tboox/tbox/build/master.svg?style=flat-square" alt="github-ci" />
     </a>
-    <a href="https://ci.appveyor.com/project/waruqi/tbox/branch/master">
-      <img src="https://img.shields.io/appveyor/ci/waruqi/tbox/master.svg?style=flat-square" alt="appveyor-ci" />
+    <a href="https://github.com/tboox/tbox/blob/master/LICENSE.md">
+      <img src="https://img.shields.io/github/license/tboox/tbox.svg?colorB=f48041&style=flat-square" alt="license" />
     </a>
     <a href="https://github.com/tboox/tbox/releases">
       <img src="https://img.shields.io/github/release/tboox/tbox.svg?style=flat-square" alt="Github All Releases" />
     </a>
   </div>
   <div>
-    <a href="https://github.com/tboox/tbox/blob/master/LICENSE.md">
-      <img src="https://img.shields.io/github/license/tboox/tbox.svg?colorB=f48041&style=flat-square" alt="license" />
-    </a>
     <a href="https://www.reddit.com/r/tboox/">
       <img src="https://img.shields.io/badge/chat-on%20reddit-ff3f34.svg?style=flat-square" alt="Reddit" />
     </a>
@@ -39,6 +36,20 @@
   <p>A glib-like cross-platform C library</p>
 </div>
 
+## Supporting the project
+
+tbox is being sponsored by the following tool; please help to support us by taking a look and signing up to a free trial. 🙏
+
+<a href="https://tracking.gitads.io/?repo=tbox">
+ <img src="https://images.gitads.io/tbox" alt="GitAds"/> 
+</a>
+
+### Sponsor
+
+Support this project by becoming a sponsor. Your logo will show up here with a link to your website. 🙏 [[Become a sponsor](https://tboox.io/#/about/sponsor)]
+
+<a href="https://opencollective.com/tbox#backers" target="_blank"><img src="https://opencollective.com/tbox/backers.svg?width=890"></a>
+
 ## Introduction ([中文](/README_zh.md))
 
 TBOX is a glib-like cross-platform C library that is simple to use yet powerful in nature.
@@ -46,13 +57,7 @@ TBOX is a glib-like cross-platform C library that is simple to use yet powerful 
 The project focuses on making C development easier and provides many modules (.e.g stream, coroutine, regex, container, algorithm ...), 
 so that any developer can quickly pick it up and enjoy the productivity boost when developing in C language.
 
-It supports the following platforms:
-
-- Windows
-- Macosx
-- Linux
-- Android
-- iOS
+It supports the following platforms: Windows, Macosx, Linux, Android, iOS, *BSD and etc.
 
 And it provides many compiling options using [xmake](https://github.com/xmake-io/xmake):
 
@@ -61,12 +66,7 @@ And it provides many compiling options using [xmake](https://github.com/xmake-io
 * Small: Disable all extensional modules and enable space optimization.
 * Micro: compiling micro library (~64K) for the embed system.
 
-If you want to know more, please refer to:
-
-* [HomePage](https://tboox.org)
-* [Documents](https://tboox.io/#/getting_started)
-* [Github](https://github.com/tboox/tbox)
-* [Gitee](https://gitee.com/tboox/tbox)
+If you want to know more, please refer to: [Documents](https://tboox.io/#/getting_started), [Github](https://github.com/tboox/tbox) and [Gitee](https://gitee.com/tboox/tbox)
 
 ## Features
 
@@ -80,7 +80,7 @@ If you want to know more, please refer to:
 
 #### The coroutine library 
 
-- Provides high-performance coroutine switch(refer to [reports](https://tboox.org/2016/10/28/benchbox-coroutine/))
+- Provides high-performance coroutine switch
 - Supports arm, arm64, x86, x86_64 ..
 - Provides channel interfaces
 - Provides semaphore and lock interfaces
@@ -88,6 +88,7 @@ If you want to know more, please refer to:
 - Provides some io servers (http ..) using coroutine
 - Provides stackfull and stackless coroutines
 - Support epoll, kqueue, poll, select and IOCP
+- Support to wait pipe, socket and process in coroutine and poller at same time
 
 #### The database library
 
@@ -292,6 +293,28 @@ int main(int argc, char** argv)
 * Email：[waruqi@gmail.com](mailto:waruqi@gmail.com)
 * Homepage：[tboox.org](https://tboox.org)
 * Community：[/r/tboox on reddit](https://www.reddit.com/r/tboox/)
-* QQ Group: 343118190
+* ChatRoom：[Char on telegram](https://t.me/tbooxorg), [Chat on gitter](https://gitter.im/tboox/tboox?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+* QQ Group: 343118190(full), 662147501
 * Wechat Public: tboox-os
+
+## Backers
+
+Thank you to all our backers! 🙏 [[Become a backer](https://opencollective.com/tbox#backer)]
+
+<a href="https://opencollective.com/tbox#backers" target="_blank"><img src="https://opencollective.com/tbox/backers.svg?width=890"></a>
+
+## Sponsors
+
+Support this project by becoming a sponsor. Your logo will show up here with a link to your website. [[Become a sponsor](https://opencollective.com/tbox#sponsor)]
+
+<a href="https://opencollective.com/tbox/sponsor/0/website" target="_blank"><img src="https://opencollective.com/tbox/sponsor/0/avatar.svg"></a>
+<a href="https://opencollective.com/tbox/sponsor/1/website" target="_blank"><img src="https://opencollective.com/tbox/sponsor/1/avatar.svg"></a>
+<a href="https://opencollective.com/tbox/sponsor/2/website" target="_blank"><img src="https://opencollective.com/tbox/sponsor/2/avatar.svg"></a>
+<a href="https://opencollective.com/tbox/sponsor/3/website" target="_blank"><img src="https://opencollective.com/tbox/sponsor/3/avatar.svg"></a>
+<a href="https://opencollective.com/tbox/sponsor/4/website" target="_blank"><img src="https://opencollective.com/tbox/sponsor/4/avatar.svg"></a>
+<a href="https://opencollective.com/tbox/sponsor/5/website" target="_blank"><img src="https://opencollective.com/tbox/sponsor/5/avatar.svg"></a>
+<a href="https://opencollective.com/tbox/sponsor/6/website" target="_blank"><img src="https://opencollective.com/tbox/sponsor/6/avatar.svg"></a>
+<a href="https://opencollective.com/tbox/sponsor/7/website" target="_blank"><img src="https://opencollective.com/tbox/sponsor/7/avatar.svg"></a>
+<a href="https://opencollective.com/tbox/sponsor/8/website" target="_blank"><img src="https://opencollective.com/tbox/sponsor/8/avatar.svg"></a>
+<a href="https://opencollective.com/tbox/sponsor/9/website" target="_blank"><img src="https://opencollective.com/tbox/sponsor/9/avatar.svg"></a>
 
