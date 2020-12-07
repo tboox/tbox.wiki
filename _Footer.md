@@ -1,1 +1,1 @@
-Copyright 2009-2017 [tboox.org](http://www.tboox.org) All Rights Reserved
+https://discord.gg/pYQ4Ezn7Ad
